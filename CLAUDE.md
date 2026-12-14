@@ -14,7 +14,7 @@ This repository hosts the Generalized Symmetries Journal Club website, organized
 ## Architecture in brief
 
 - Content lives in `_data/*.yml`; `index.html` holds the prose and loops over the data via `_includes/meeting.html` and `_includes/paper.html`. Edit the YAML, never hand-write meeting HTML.
-- `_config.yml` has a `hiatus` switch: while true, a status note is shown and `_data/upcoming.yml` (stale April 2025 placeholders) is not rendered.
+- `_config.yml` has a `hiatus` switch: while true, a status note is shown and `_data/upcoming.yml` (currently empty) is not rendered.
 - Styling is a single dependency-free `assets/css/main.css` (light and dark via `prefers-color-scheme`).
 - GitHub Pages runs Jekyll 3.10. Keep Liquid compatible with it (no Jekyll-4-only filters). Local preview uses Jekyll 4 (see README); with Homebrew Ruby 4, Liquid must be 4.0.4+ or builds fail with `tainted?` errors.
 - The archive was migrated from hand-written HTML in Dec 2026. Years were reconstructed from weekdays; `# REVIEW:` comments in `_data/meetings.yml` mark duplicate-date entries awaiting the organizer's decision. The meeting-format and mailing-list sections were removed at the organizer's request because they were out of date. The legacy page is in git history (commit 2528e0b and earlier).

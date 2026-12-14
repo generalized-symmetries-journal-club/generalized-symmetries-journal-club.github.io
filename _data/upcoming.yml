@@ -1,22 +1,4 @@
-# Upcoming meetings. NOT rendered while the club is on hiatus (see _config.yml).
-# The entries below are stale placeholders kept from the April 2025 site;
-# it is not known whether these talks took place.
-
-- date: 2025-04-30
-  kind: tbd
-  text: "TBD"
-
-- date: 2025-04-16
-  presenter: "Vinay Patil"
-  affiliation: "MPI-PKS"
-
-- date: 2025-04-16
-  presenter: "Dhruv Tiwari"
-  affiliation: "MPI-PKS"
-  title: "Quotient symmetry protected topological phenomena"
-  authors: "Ruben Verresen, Julian Bibo, Frank Pollmann"
-  link: "https://arxiv.org/abs/2102.08967"
-
-- date: 2025-04-16
-  presenter: "Meng Zeng"
-  affiliation: "MPI-PKS"
+# Upcoming meetings, soonest first, using the same fields as meetings.yml.
+# Rendered only when `hiatus: false` in _config.yml. Move entries to the top
+# of meetings.yml once they have taken place.
+[]
