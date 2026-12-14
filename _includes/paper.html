@@ -1,0 +1,9 @@
+{%- comment -%}
+  One entry of a paper list. Usage: {% include paper.html paper=p %}
+{%- endcomment -%}
+{%- assign p = include.paper -%}
+<li class="paper">
+  <span class="paper-title">{% if p.link %}<a href="{{ p.link }}">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}</span>
+  {%- if p.authors %}<span class="paper-authors">{{ p.authors | escape }}</span>{% endif %}
+  {%- if p.link %}<span class="paper-source">{% include source.html url=p.link %}</span>{% endif %}
+</li>

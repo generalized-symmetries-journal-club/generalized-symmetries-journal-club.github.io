@@ -1,0 +1,18 @@
+title: Generalized Symmetries Journal Club
+description: >-
+  A journal club on generalized symmetries and their consequences in condensed
+  matter physics, with an archive of past talks, recordings, and a reading list.
+url: https://generalized-symmetries-journal-club.github.io
+baseurl: ""
+
+# Club status. While `hiatus` is true, the status note is shown and the
+# upcoming-meetings list (_data/upcoming.yml) is not rendered.
+hiatus: true
+status_note: >-
+  The journal club is currently on hiatus. The archive of past meetings,
+  recordings, and the reading list remain available below.
+
+# Files that are part of the repository but not of the website.
+exclude:
+  - CLAUDE.md
+  - README.md

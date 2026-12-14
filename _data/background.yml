@@ -1,0 +1,34 @@
+# Papers in the 'Other useful materials' section.
+
+foundational:
+  - title: "Generalized global symmetries"
+    authors: "Davide Gaiotto, Anton Kapustin, Nathan Seiberg, Brian Willett"
+    link: "https://link.springer.com/article/10.1007/JHEP02(2015)172"
+
+reviews:
+  - title: "Generalized Symmetries in Condensed Matter"
+    authors: "John McGreevy"
+    link: "https://www.annualreviews.org/doi/10.1146/annurev-conmatphys-040721-021029"
+
+further:
+  - title: "An Introduction to Higher-Form Symmetries"
+    authors: "Pedro R. S. Gomes"
+    link: "https://arxiv.org/abs/2303.01817"
+  - title: "String-net condensation: A physical mechanism for topological phases"
+    authors: "Michael A. Levin and Xiao-Gang Wen"
+    link: "https://link.aps.org/doi/10.1103/PhysRevB.71.045110"
+  - title: "p-Form Electrodynamics"
+    authors: "Marc Henneaux and Claudio Teitelboim"
+    link: "https://link.springer.com/article/10.1007/BF01889624"
+  - title: "Gauge Invariance for Extended Objects"
+    authors: "Claudio Teitelboim"
+    link: "https://www.sciencedirect.com/science/article/pii/0370269386905460?via%3Dihub"
+  - title: "Monopoles of Higher Rank"
+    authors: "Claudio Teitelboim"
+    link: "https://www.sciencedirect.com/science/article/pii/0370269386905472?via%3Dihub"
+  - title: "p-Form Electromagnetism on Discrete Spacetimes"
+    authors: "Derek Wise"
+    link: "https://iopscience.iop.org/article/10.1088/0264-9381/23/17/004"
+  - title: "Colloquium: Photons and electrons as emergent phenomena"
+    authors: "Michael Levin and Xiao-Gang Wen"
+    link: "https://link.aps.org/doi/10.1103/RevModPhys.77.871"

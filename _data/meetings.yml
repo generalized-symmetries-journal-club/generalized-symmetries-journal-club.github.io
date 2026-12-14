@@ -1,0 +1,485 @@
+# Past meetings, newest first. Single source of truth for the archive.
+# Schema: see README.md. Years were inferred from the weekday of each date
+# (all original labels gave weekday + month + day only).
+
+- date: 2025-04-23
+  kind: break
+  text: "Break"
+
+- date: 2025-04-16
+  presenter: "Kristian Tyn Kai Chung"
+  affiliation: "MPI-PKS"
+  title: "Quantum phases and transitions in spin chains with non-invertible symmetries"
+  authors: "Arkya Chatterjee, Ömer M. Aksoy and Xiao-Gang Wen"
+  link: "https://scipost.org/10.21468/SciPostPhys.17.4.115"
+
+- date: 2025-04-09
+  kind: break
+  text: "Break"
+
+- date: 2025-04-02
+  presenter: "Kristian Tyn Kai Chung"
+  affiliation: "MPI-PKS"
+  title: "Pivoting through the chiral-clock family"
+  authors: "Nick G. Jones, Abhishodh Prakash, Paul Fendley"
+  link: "https://scipost.org/10.21468/SciPostPhys.18.3.094"
+
+# REVIEW: two identical entries for 2025-03-26 in the original site (possibly a duplicate, possibly a two-part talk). Kept both.
+- date: 2025-03-26
+  presenter: "Kristian Tyn Kai Chung"
+  affiliation: "MPI-PKS"
+  title: "Lattice Models for Phases and Transitions with Non-Invertible Symmetries"
+  authors: "Lakshya Bhardwaj, Lea E. Bottini, Sakura Schafer-Nameki, Apoorv Tiwari"
+  link: "https://arxiv.org/abs/2405.05964"
+
+- date: 2025-03-26
+  presenter: "Kristian Tyn Kai Chung"
+  affiliation: "MPI-PKS"
+  title: "Lattice Models for Phases and Transitions with Non-Invertible Symmetries"
+  authors: "Lakshya Bhardwaj, Lea E. Bottini, Sakura Schafer-Nameki, Apoorv Tiwari"
+  link: "https://arxiv.org/abs/2405.05964"
+
+- date: 2025-03-19
+  kind: break
+  text: "Break due to March Meeting and DPG"
+
+- date: 2025-03-12
+  presenter: "Chris Hooley"
+  affiliation: "Coventry University"
+  title: "Entanglement spectrum of a topological phase in one dimension"
+  authors: "Frank Pollmann, Ari M. Turner, Erez Berg, Masaki Oshikawa"
+  link: "https://journals.aps.org/prb/abstract/10.1103/PhysRevB.81.064439"
+
+- date: 2025-03-05
+  presenter: "Meng Zeng"
+  affiliation: "MPI-PKS"
+  title: "Quantized Axial Charge of Staggered Fermions and the Chiral Anomaly"
+  authors: "Arkya Chatterjee, Salvatore D. Pace, and Shu-Heng Shao"
+  link: "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.134.021601"
+
+- date: 2025-02-26
+  presenter: "Parasar Thulasiram"
+  affiliation: "MPI-PKS"
+  title: "Fermion liquids as quantum Hall liquids in phase space: A unified approach for anomalies and responses"
+  authors: "Jaychandran Padayasi, Ken K. W. Ma, and Kun Yang"
+  link: "https://arxiv.org/abs/2501.08379v1"
+
+- date: 2025-02-19
+  presenter: "Dhruv Tiwari"
+  affiliation: "MPI-PKS"
+  title: "Long-Range Entanglement from Measuring Symmetry-Protected Topological Phases"
+  authors: "Nathanan Tantivasadakarn, Ryan Thorngren, Ashvin Vishwanath, Ruben Verresen"
+  link: "https://journals.aps.org/prx/abstract/10.1103/PhysRevX.14.021040"
+
+- date: 2025-02-12
+  presenter: "Sergej Moroz"
+  affiliation: "Karlstad University"
+  title: "Lattice T-duality from non-invertible symmetries in quantum spin chains"
+  authors: "Salvatore D. Pace, Arkya Chatterjee, Shu-Heng Shao"
+  link: "https://arxiv.org/abs/2412.18606"
+
+- date: 2025-02-05
+  kind: break
+  text: "Break"
+
+- date: 2025-01-29
+  presenter: "Juliane Graf"
+  affiliation: "Karlstad University"
+  title: "The Ising dual-reflection interface: Z4 symmetry, Majorana strong zero modes and SPT phases"
+  authors: "Juliane Graf, Federica Maria Surace, Marcus Berg, Sergej Moroz"
+  link: "http://arxiv.org/abs/2412.06377"
+
+- date: 2025-01-15
+  presenter: "Chris Hooley"
+  affiliation: "Coventry University"
+  title: "Anyonic Chains, Topological Defects, and Conformal Field Theory"
+  authors: "Matthew Buican, Andrey Gromov"
+  link: "https://link.springer.com/article/10.1007/s00220-017-2995-6"
+  videos:
+    - url: "https://youtu.be/ZpMcwJILG2k"
+
+- date: 2025-01-08
+  presenter: "Kristian Tyn Kai Chung"
+  affiliation: "MPI-PKS"
+  title: "Topological defects on the lattice: I. The Ising model"
+  authors: "David Aasen, Roger S. K. Mong, Paul Fendley"
+  link: "https://iopscience.iop.org/article/10.1088/1751-8113/49/35/354001"
+
+- date: 2025-01-01
+  kind: break
+  text: "Happy New Year!"
+
+- date: 2024-12-25
+  kind: break
+  text: "Merry Christmas!"
+
+- date: 2024-12-18
+  presenter: "Kristian Tyn Kai Chung"
+  affiliation: "MPI-PKS"
+  title: "Fault-Tolerant Quantum Computation by Anyons"
+  authors: "A. Yu. Kitaev"
+  link: "https://www.sciencedirect.com/science/article/pii/S0003491602000180"
+
+- date: 2024-12-11
+  presenter: "Kristian Tyn Kai Chung"
+  affiliation: "MPI-PKS"
+  title: "Non-invertible symmetry-protected topological order in a group-based cluster state"
+  authors: "Christopher Fechisin, Nathanan Tantivasadakarn, and Victor V. Albert"
+  link: "https://arxiv.org/abs/2312.09272"
+  videos:
+    - url: "https://youtu.be/DqbZwhF5CnM"
+
+- date: 2024-12-04
+  kind: break
+  text: "break"
+
+- date: 2024-11-27
+  presenter: "Kristian Tyn Kai Chung"
+  affiliation: "MPI-PKS"
+  title: "(SPT-)LSM theorems from projective non-invertible symmetries (Part 3)"
+  authors: "Salvatore D. Pace, Ho Tat Lam, Ömer M. Aksoy"
+  link: "https://arxiv.org/abs/2409.18113"
+  videos:
+    - url: "https://youtu.be/a2kQJnsMyfI"
+
+- date: 2024-11-20
+  kind: break
+  text: "Break (Holiday)"
+
+- date: 2024-11-13
+  presenter: "Kristian Tyn Kai Chung"
+  affiliation: "MPI-PKS"
+  title: "(SPT-)LSM theorems from projective non-invertible symmetries (Part 2)"
+  authors: "Salvatore D. Pace, Ho Tat Lam, Ömer M. Aksoy"
+  link: "https://arxiv.org/abs/2409.18113"
+  videos:
+    - url: "https://youtu.be/z8hvehYvJcg"
+
+- date: 2024-11-06
+  presenter: "Kristian Tyn Kai Chung"
+  affiliation: "MPI-PKS"
+  title: "(SPT-)LSM theorems from projective non-invertible symmetries (Part 1)"
+  authors: "Salvatore D. Pace, Ho Tat Lam, Ömer M. Aksoy"
+  link: "https://arxiv.org/abs/2409.18113"
+  videos:
+    - url: "https://youtu.be/_VyYhIERtj0"
+
+- date: 2024-10-30
+  kind: break
+  text: "Break"
+
+- date: 2024-10-23
+  presenter: "Matheus H. Martins Costa"
+  affiliation: "IFW Dresden"
+  title: "Generalized symmetries and Noether's theorem in QFT"
+  authors: "Valentin Benedetti, Horacio Casini, Javier M. Magan"
+  link: "https://link.springer.com/article/10.1007/JHEP08(2022)304"
+  videos:
+    - url: "https://youtu.be/lGNprCawpPQ"
+
+- date: 2024-10-16
+  kind: break
+  text: "Break"
+
+- date: 2024-10-09
+  kind: break
+  text: "Break"
+
+- date: 2024-10-02
+  kind: break
+  text: "Break"
+
+- date: 2024-09-25
+  kind: break
+  text: "Break due to ct.qmat conference"
+
+- date: 2024-09-18
+  presenter: "Rafael Flores-Calderon"
+  affiliation: "MPI-PKS"
+  title: "Cluster State as a Noninvertible Symmetry-Protected Topological Phase"
+  authors: "Sahand Seifnashri and Shu-Heng Shao"
+  link: "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.133.116601"
+  videos:
+    - url: "https://youtu.be/QosH5UC3uHY"
+
+- date: 2024-09-11
+  presenter: "Archi Banerjee"
+  affiliation: "MPI-PKS"
+  title: "Gauging the Kitaev chain"
+  authors: "Umberto Borla, Ruben Verresen, Jeet Shah, Sergej Moroz"
+  link: "https://scipost.org/10.21468/SciPostPhys.10.6.148"
+  videos:
+    - url: "https://youtu.be/Iks8Uh5d6SM"
+
+- date: 2024-09-04
+  presenter: "Sheng-Jie Huang"
+  affiliation: "MPI-PKS"
+  title: "Topological holography, quantum criticality, and boundary states"
+  authors: "Sheng-Jie Huang, Meng Cheng"
+  link: "https://arxiv.org/abs/2310.16878"
+
+- date: 2024-08-28
+  presenter: "Luisa Eck"
+  affiliation: "Oxford"
+  title: "Fusion surface models: 2+1d lattice models from fusion 2-categories"
+  authors: "Kansei Inamura, Kantaro Ohmori"
+  link: "https://scipost.org/SciPostPhys.16.6.143"
+
+- date: 2024-08-21
+  presenter: "Paul McClarty"
+  affiliation: "Laboratoire Léon Brillouin Saclay"
+  title: "Lectures on the Infrared Structure of Gravity and Gauge Theory"
+  authors: "Andrew Strominger"
+  link: "http://arxiv.org/abs/1703.05448"
+
+- date: 2024-08-14
+  kind: break
+  text: "Break due to Symmetries 2024 Conference"
+
+- date: 2024-08-07
+  presenter: "Meng Zeng"
+  affiliation: "MPI-PKS"
+  title: "Gapless symmetry-protected topological phases and generalized deconfined critical points from gauging a finite subgroup"
+  authors: "Lei Su, Meng Zeng"
+  link: "https://arxiv.org/abs/2401.11702"
+  videos:
+    - url: "https://youtu.be/C7UJFtxQtiQ"
+      label: "part 1"
+    - url: "https://youtu.be/nnU-on9xhOc"
+      label: "part 2"
+
+- date: 2024-07-31
+  presenter: "Kristian Tyn Kai Chung"
+  affiliation: "MPI-PKS"
+  title: "Instanton Density Operator in Lattice QCD from Higher Category Theory"
+  authors: "Jing-Yuan Chen"
+  link: "http://arxiv.org/abs/2406.06673"
+  videos:
+    - url: "https://youtu.be/cRvCT6pNGt0"
+
+- date: 2024-07-24
+  presenter: "Gurkirat Singh"
+  affiliation: "IISc Bangalore, MPI-PKS"
+  title: "Flow of higher Berry curvature and bulk-boundary correspondence in parametrized quantum systems"
+  authors: "Xueda Wen, Marvin Qi, Agnès Beaudry, Juan Moreno, Markus J. Pflaum, Daniel Spiegel, Ashvin Vishwanath, and Michael Hermele"
+  link: "https://journals.aps.org/prb/abstract/10.1103/PhysRevB.108.125147"
+  videos:
+    - url: "https://youtu.be/zR14YwGpBEU"
+
+# REVIEW: two entries dated 2024-07-17 (a talk and a break) in the original site; 2024-07-10 has no entry, so one date may be a typo. Kept both as written.
+- date: 2024-07-17
+  presenter: "Michael Rampp"
+  affiliation: "MPI-PKS"
+  title: "Matrix product states and projected entangled pair states: Concepts, symmetries, theorems"
+  authors: "J. Ignacio Cirac, David Pérez-García, Norbert Schuch, and Frank Verstraete"
+  link: "https://journals.aps.org/rmp/abstract/10.1103/RevModPhys.93.045003"
+  videos:
+    - url: "https://youtu.be/JYbtVUAlFcE"
+
+- date: 2024-07-17
+  kind: break
+  text: "Break due to TQMMSP Conference"
+
+- date: 2024-07-03
+  presenter: "Adipta Pal"
+  affiliation: "MPI-PKS"
+  title: "Higher-dimensional generalizations of Berry curvature"
+  authors: "Anton Kapustin and Lev Spodyneiko"
+  link: "https://journals.aps.org/prb/abstract/10.1103/PhysRevB.101.235130"
+  videos:
+    - url: "https://youtu.be/8uAvfAnwkJA"
+
+- date: 2024-06-26
+  presenter: "Zohar Nussinov"
+  affiliation: "Washington University in St. Louis"
+  title: "Generalized Symmetries, Dualities, Topological Orders, and Topological Quantum Field Theories"
+  authors: "Zohar Nussinov"
+  link_note: "n/a"
+  videos:
+    - url: "https://youtu.be/-XIxN8gW3W0"
+
+- date: 2024-06-19
+  presenter: "Chris Hooley"
+  affiliation: "MPI-PKS"
+  title: "What's Done Cannot Be Undone: TASI Lectures on Non-Invertible Symmetries"
+  authors: "Shu-Heng Shao"
+  link: "https://arxiv.org/abs/2308.00747"
+  videos:
+    - url: "https://youtu.be/X9iMvphN37M"
+
+# REVIEW: two talks dated 2024-06-12 in the original site; 2024-06-05 has no entry. Kept both as written.
+- date: 2024-06-12
+  presenter: "Parasar Thulasiram"
+  affiliation: "MPI-PKS"
+  title: "Superfluids as Higher-form Anomalies"
+  authors: "Luca V. Delacrétaz, Diego M. Hofman, Grégoire Mathys"
+  link: "https://arxiv.org/abs/1908.06977"
+
+- date: 2024-06-12
+  presenter: "Kristian Tyn Kai Chung"
+  affiliation: "MPI-PKS"
+  title: "ICTP Lectures on (Non-)Invertible Generalized Symmetries"
+  authors: "Sakura Schafer-Nameki"
+  link: "https://arxiv.org/abs/2305.18296"
+
+- date: 2024-05-29
+  presenter: "Kristian Tyn Kai Chung"
+  affiliation: "MPI-PKS"
+  title: "Higgs Phases and Boundary Criticality (Higher-Form Abelian Higgs Models)"
+  authors: "Kristian Tyn Kai Chung, Rafael Flores-Calderón, Rafael C. Torres, Pedro Ribeiro, Sergej Moroz, Paul McClarty"
+  link: "https://arxiv.org/abs/2404.17001"
+
+- date: 2024-05-22
+  presenter: "Kristian Tyn Kai Chung"
+  affiliation: "MPI-PKS"
+  title: "Electric-Magnetic Duality in the Abelian-Higgs Model"
+  authors: "n/a"
+  link_note: "n/a"
+
+- date: 2024-05-15
+  kind: break
+  text: "Break"
+
+- date: 2024-05-08
+  kind: break
+  text: "Break"
+
+- date: 2024-05-01
+  kind: break
+  text: "Break"
+
+- date: 2024-04-24
+  kind: break
+  text: "Break"
+
+- date: 2024-04-17
+  presenter: "Kristian Tyn Kai Chung"
+  affiliation: "MPI-PKS"
+  title: "Introduction to the Lattice Abelian-Higgs Model"
+  authors: "n/a"
+  link_note: "n/a"
+
+- date: 2024-04-10
+  presenter: "Chris Hooley"
+  affiliation: "MPI-PKS"
+  title: "Anomalies Overview II: Phys 583 Notes"
+  authors: "Eduardo Fradkin"
+  link: "https://eduardo.physics.illinois.edu/phys583/physics583.html"
+
+- date: 2024-04-03
+  presenter: "Kristian Tyn Kai Chung"
+  affiliation: "MPI-PKS"
+  title: "Anomalies Overview I (appendices of Higgs Condensates are Symmetry Protected Topological Phases: II. U(1) Gauge Theory and Superconductor)"
+  authors: "Ryan Thorngren, Tibor Rakovszky, Ruben Verresen, Ashvin Vishwanath"
+  link: "https://arxiv.org/abs/2303.08136"
+  videos:
+    - url: "https://www.youtube.com/watch?v=_KclJcLmbP8"
+
+- date: 2024-03-27
+  kind: break
+  text: "Break due to ct.qmat retreat"
+
+- date: 2024-03-20
+  kind: break
+  text: "Break due to DPG"
+
+- date: 2024-03-13
+  kind: break
+  text: "Break"
+
+- date: 2024-03-06
+  presenter: "Parasar Thulasiram"
+  affiliation: "MPI-PKS"
+  title: "Non-Fermi Liquids as Ersatz Fermi Liquids: General Constraints on Compressible Metals"
+  authors: "Dominic V. Else, Ryan Thorngren, and T. Senthil"
+  link: "https://journals.aps.org/prx/abstract/10.1103/PhysRevX.11.021005"
+  videos:
+    - url: "https://www.youtube.com/watch?v=5emKIeNVljY"
+
+- date: 2024-02-28
+  presenter: "Dušan Đorđević"
+  affiliation: "Belgrade, Inst. Phys."
+  title: "An invitation to higher gauge theory (part 2)"
+  authors: "John Baez & John Huerta"
+  link: "https://link.springer.com/article/10.1007/s10714-010-1070-9"
+
+- date: 2024-02-21
+  presenter: "Gautham Nambiar"
+  affiliation: "U. Maryland"
+  title: "Renormalization Group for Field Theory on Loops"
+  authors: "Nambiar et al."
+  link_note: "unpublished"
+
+- date: 2024-02-14
+  presenter: "Paul A. McClarty"
+  affiliation: "Laboratoire Léon Brillouin Saclay"
+  title: "Lieb-Schultz-Mattis, Luttinger, and 't Hooft -- anomaly matching in lattice systems"
+  authors: "Meng Cheng, Nathan Seiberg"
+  link: "https://scipost.org/10.21468/SciPostPhys.15.2.051"
+
+- date: 2024-02-07
+  presenter: "Kristian Tyn Kai Chung"
+  affiliation: "MPI-PKS"
+  title: "Mean string field theory: Landau-Ginzburg theory for 1-form symmetries"
+  authors: "Nabil Iqbal and John McGreevy"
+  link: "https://scipost.org/10.21468/SciPostPhys.13.5.114"
+
+- date: 2024-01-31
+  presenter: "Dušan Đorđević"
+  affiliation: "Belgrade, Inst. Phys."
+  title: "An invitation to higher gauge theory (part 1)"
+  authors: "John Baez & John Huerta"
+  link: "https://link.springer.com/article/10.1007/s10714-010-1070-9"
+
+- date: 2024-01-24
+  presenter: "Kristian Tyn Kai Chung"
+  affiliation: "MPI-PKS"
+  title: "Emergent generalized symmetries in ordered phases"
+  authors: "Salvatore D. Pace"
+  link: "http://arxiv.org/abs/2308.05730"
+
+- date: 2024-01-17
+  presenter: "Chris Hooley"
+  affiliation: "MPI-PKS"
+  title: "Generalized Symmetries in Condensed Matter"
+  title_note: "(Section 2.4: Photon as Goldstone boson)"
+  authors: "John McGreevy"
+  link: "https://www.annualreviews.org/doi/full/10.1146/annurev-conmatphys-040721-021029"
+
+- date: 2024-01-12
+  presenter: "Sergej Moroz"
+  affiliation: "Karlstad University"
+  title: "Symmetries and anomalies of Kitaev spin-<em>S</em> models"
+  authors: "Ruizhi Liu, Ho Tat Lam, Han Ma, Liujun Zou"
+  link: "https://arxiv.org/abs/2310.16839"
+
+- date: 2023-12-15
+  presenter: "Paul A. McClarty"
+  affiliation: "MPI-PKS"
+  title: "Exact emergent higher-form symmetries in bosonic lattice models"
+  authors: "Salvatore D. Pace, Xiao-Gang Wen"
+  link: "https://arxiv.org/abs/2301.05261"
+
+- date: 2023-12-08
+  presenter: "Kristian Tyn Kai Chung"
+  affiliation: "MPI-PKS"
+  title: "Higher-form symmetries and spontaneous symmetry breaking (part 2)"
+  authors: "Ethan Lake"
+  link: "https://arxiv.org/abs/1802.07747"
+
+- date: 2023-12-01
+  presenter: "Rafael Flores-Calderon"
+  affiliation: "MPI-PKS"
+  title: "Higher-form symmetries and spontaneous symmetry breaking (part 1)"
+  authors: "Ethan Lake"
+  link: "https://arxiv.org/abs/1802.07747"
+
+- date: 2023-11-24
+  presenter: "Kristian Tyn Kai Chung"
+  affiliation: "MPI-PKS"
+  description: "Introduction to Higher-Form Symmetries in Gauge Theories"
+
+- date: 2023-11-17
+  presenter: "Kristian Tyn Kai Chung"
+  affiliation: "MPI-PKS"
+  description: "Introduction to Topology: Homotopy, Homology, Cohomology"

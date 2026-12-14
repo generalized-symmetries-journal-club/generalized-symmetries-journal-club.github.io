@@ -1,0 +1,37 @@
+{%- comment -%}
+  One meeting in the archive or upcoming list. Usage: {% include meeting.html m=m %}
+  Values of "n/a" in the data are kept for the record but not displayed.
+{%- endcomment -%}
+{%- assign m = include.m -%}
+{%- if m.kind == "break" or m.kind == "tbd" -%}
+<li class="meeting meeting-break">
+  <time datetime="{{ m.date }}">{{ m.date | date: "%b %-d" }}</time>
+  <span class="break-text">{{ m.text | escape }}</span>
+</li>
+{%- else -%}
+<li class="meeting">
+  <time datetime="{{ m.date }}">{{ m.date | date: "%b %-d" }}</time>
+  <div class="meeting-body">
+    {%- if m.title or m.description %}
+    <p class="meeting-title">
+      {%- if m.title -%}
+        {%- if m.link %}<a href="{{ m.link }}">{{ m.title }}</a>{% else %}{{ m.title }}{% endif -%}
+        {%- if m.title_note %} <span class="title-note">{{ m.title_note | escape }}</span>{% endif -%}
+      {%- else -%}{{ m.description }}{%- endif -%}
+    </p>
+    {%- endif %}
+    {%- if m.authors and m.authors != "n/a" %}
+    <p class="meeting-authors">{{ m.authors | escape }}</p>
+    {%- endif %}
+    <p class="meeting-meta">
+      <span class="presenter">{{ m.presenter | escape }}</span>
+      {%- if m.affiliation %}<span class="affiliation">{{ m.affiliation | escape }}</span>{% endif -%}
+      {%- if m.link %}<a class="source" href="{{ m.link }}">{% include source.html url=m.link %}</a>
+      {%- elsif m.link_note and m.link_note != "n/a" %}<span class="source">{{ m.link_note | escape }}</span>{% endif -%}
+      {%- for v in m.videos %}
+      <a class="badge-video" href="{{ v.url }}"><svg aria-hidden="true" viewBox="0 0 16 16" width="12" height="12"><path d="M4 2.5v11l9-5.5z" fill="currentColor"/></svg>Video{% if v.label %} ({{ v.label | escape }}){% endif %}</a>
+      {%- endfor %}
+    </p>
+  </div>
+</li>
+{%- endif -%}
