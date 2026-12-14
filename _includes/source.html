@@ -1,0 +1,17 @@
+{%- comment -%}
+  Short label for a paper link: "arXiv:2405.05964" for arXiv abstracts,
+  otherwise the publisher name derived from the host.
+  Usage: {% include source.html url=paper.link %}
+{%- endcomment -%}
+{%- assign url = include.url -%}
+{%- if url contains "arxiv.org/abs/" -%}
+  {%- assign id = url | split: "/abs/" | last -%}arXiv:{{ id }}
+{%- elsif url contains "aps.org" -%}APS
+{%- elsif url contains "scipost.org" -%}SciPost
+{%- elsif url contains "springer.com" -%}Springer
+{%- elsif url contains "sciencedirect.com" -%}ScienceDirect
+{%- elsif url contains "annualreviews.org" -%}Annual Reviews
+{%- elsif url contains "iopscience.iop.org" -%}IOP
+{%- elsif url contains "doi.org" -%}DOI
+{%- else -%}{{ url | split: "//" | last | split: "/" | first | remove: "www." }}
+{%- endif -%}

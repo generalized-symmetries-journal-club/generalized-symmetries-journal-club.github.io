@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ site.title }}</title>
+  <meta name="description" content="{{ site.description | strip }}">
+  <link rel="canonical" href="{{ site.url }}{{ page.url | replace: 'index.html', '' }}">
+  <meta property="og:title" content="{{ site.title }}">
+  <meta property="og:description" content="{{ site.description | strip }}">
+  <meta property="og:url" content="{{ site.url }}/">
+  <meta property="og:type" content="website">
+  <meta name="color-scheme" content="light dark">
+  <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap">
+      <p class="site-kicker">Journal club · established at MPI-PKS, Dresden</p>
+      <h1 id="generalized-symmetries-journal-club" class="site-title">{{ site.title }}</h1>
+      <nav class="site-nav" aria-label="Sections">
+        <a href="#about">About</a>
+        <a href="#Recordings">Recordings</a>
+        <a href="#Previous">Past meetings</a>
+        <a href="#Calendar">Reading list</a>
+        <a href="#Redundant">Background</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="wrap">
+    {{ content }}
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>Organized by <a href="https://ktchung-p.github.io">Kristian Tyn Kai Chung</a>. Source on <a href="https://github.com/generalized-symmetries-journal-club/generalized-symmetries-journal-club.github.io">GitHub</a>.</p>
+    </div>
+  </footer>
+</body>
+</html>
